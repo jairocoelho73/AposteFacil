@@ -1,0 +1,9 @@
+[build]
+publish = "landing"
+command = ""
+
+# Opcional: redirecionar tudo para index.html (SPA)
+# [[redirects]]
+# from = "/*"
+# to = "/index.html"
+# status = 200
